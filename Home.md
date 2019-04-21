@@ -1,2 +1,2 @@
-Welcome to the Nissan wiki!
-This page belongs to [Lynnes Nissan West](https://lynnesnissanwest.com) as a Nissan Media USA
+Welcome to the Auto wiki!
+This page belongs to [Autospix](https://autospix.com) as a Nissan Media USA
